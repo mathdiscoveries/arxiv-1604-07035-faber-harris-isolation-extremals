@@ -81,12 +81,12 @@ sources:
     type: paper
     location: "https://arxiv.org/abs/math/0606646"
     relationship: background
-    note: "Neighboring matroid-basis counting invariant F(M, x) (European J. Combin. 30(8):1727-1757, 2009; arXiv:math/0606646v4, 2020; pp. 1-10 of open-access arXiv PDF read directly; paywalled journal printing not read directly). Proposition 2.1, Definition 2.3, and Theorem 3.1 directly give |Z(C_4, d, g)| = [d(d-1)]^2 for U_{1,2} oplus U_{1,2}."
+    note: "Neighboring matroid-basis counting invariant F(M, x) (European J. Combin. 30(8):1727-1757, 2009; arXiv:math/0606646v4, 2020; pp. 1-10 of open-access arXiv PDF read directly; paywalled journal printing not read directly). Proposition 2.1, Definition 2.3, and Theorem 3.1 directly give |Z(C_4, D, g)| = [D(D-1)]^2 (with D weight levels) for U_{1,2} oplus U_{1,2}."
 
 related_formalizations: []
 
 status:
-  scope: "Lean 4.35 + Mathlib formalization proving all 8 of 8 compared theorems in comparator.json unconditionally (zero external Lean barriers; IsolationExtremals/Verify.lean checks axioms on all 8 public proved theorems in IsolationExtremals; IsolationExtremals/Sanity.lean provides 8 hypothesis-satisfiability witnesses and 28 affirmative and negative tests covering all 14 specification definitions; Solution.lean and the proved library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 8 intentional Palomar Comparator sorry placeholders)."
+  scope: "Lean 4.35 + Mathlib formalization proving all 8 of 8 compared theorems in comparator.json unconditionally (zero external Lean barriers; IsolationExtremals/Verify.lean checks axioms on all eight compared theorems in IsolationExtremals; IsolationExtremals/Sanity.lean provides 8 hypothesis-satisfiability witnesses and 28 affirmative and negative tests covering all 14 specification definitions; Solution.lean and the proved library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 8 intentional Palomar Comparator sorry placeholders)."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -112,7 +112,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "An automated statement-fidelity assessment examines all 8 compared formal theorem statements, all 14 project-local specification definitions in Challenge.lean, and the Sanity.lean tests (8 hypothesis-satisfiability witnesses plus 28 affirmative and negative tests covering every definition), mapping and comparing the formal statements against the companion informal mathematical statements in IsolationExtremals/fidelity.json. Mechanically, the Lean 4.35.0 kernel (lake build and IsolationExtremals/Verify.lean covering all 8 public proved theorems) verifies zero sorry in Solution.lean and the proved library, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+  notes: "An automated statement-fidelity assessment examines all 8 compared formal theorem statements, all 14 project-local specification definitions in Challenge.lean, and the Sanity.lean tests (8 hypothesis-satisfiability witnesses plus 28 affirmative and negative tests covering every definition), mapping and comparing the formal statements against the companion informal mathematical statements in IsolationExtremals/fidelity.json. Mechanically, the Lean 4.35.0 kernel (lake build and IsolationExtremals/Verify.lean covering all eight compared theorems) verifies zero sorry in Solution.lean and the proved library, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "IsolationExtremals"
