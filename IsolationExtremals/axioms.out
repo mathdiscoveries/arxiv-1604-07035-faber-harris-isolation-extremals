@@ -1,0 +1,10 @@
+'IsolationExtremals.isolatingSet_minEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsolationExtremals.faber_harris_layerOne_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsolationExtremals.faber_harris_total_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsolationExtremals.extremalClutters_attain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsolationExtremals.isolation_equality_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsolationExtremals.strictLayerOne_isolation_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsolationExtremals.singleton_attains_layerOne_and_strictLayerOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IsolationExtremals.strictLayerOne_improves_conditioning' depends on axioms: [propext, Classical.choice, Quot.sound]

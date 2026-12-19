@@ -1,0 +1,135 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "All-d, General-Weight Equality Classification for the Isolation Lemma and Affirmative Resolution of Faber-Harris §7(3)"
+  description: "Pure-kernel Lean 4.35 + Mathlib formalization proving all 8 of 8 compared theorems unconditionally (zero sorry in the proved solution and library, zero native_decide, standard axioms only). Building self-contained proofs of the Faber-Harris layer-one and total Isolation Lemma bounds (arXiv:2607.06171v1) via fractional charging, we prove two main results for nonempty hypergraphs H on N >= 2 vertices with D >= 2 levels and any common strictly increasing positive vertex score g (zero edge offsets): (1) extending Faber and Streib (arXiv:1602.01770v1, D = 2 ordinary weights) to all D >= 2 and general g, equality |Z(H, D, g)| = N sum_{j=0}^{D-1} j^{N-1} holds if and only if minEdges H is S_N, bar(S)_N, or C_4 = K_{2,2} (using Nicomachus's identity for C_4); and (2) settling the prose conditioning question of Faber and Harris (arXiv:1604.07035v4, §7(3)), restricting uniformly to X = W_1 \\ {0^N} guarantees |Z(H, D, g) cap X| >= N(D-1)^{N-1}, strictly improving worst-case probability over W_1. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1604-07035-faber-harris-isolation-extremals"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C65", "05D05", "68W20"]
+
+sources:
+  - title: "All-d, General-Weight Equality Classification for the Isolation Lemma and Affirmative Resolution of Faber-Harris §7(3)"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-1604-07035-faber-harris-isolation-extremals"
+    type: paper
+    location: "https://mathdiscoveries.org/results/arxiv-1604-07035-faber-harris-isolation-extremals"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion research finding. All 8 compared theorems (8 of 8 claims, zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "The singleton hypergraph is extremal for the Isolation Lemma"
+    authors:
+      - "Vance Faber"
+      - "David G. Harris"
+    id: "arxiv:2607.06171"
+    type: paper
+    location: "https://arxiv.org/abs/2607.06171"
+    relationship: formalizes
+    note: "Open-access preprint arXiv:2607.06171v1 (2026-07-07), read in full text (TeX and PDF); proves Theorems 1, 5, and §5 fractional charging layer bounds formalized here from scratch."
+  - title: "Tight bounds and conjectures for the isolation lemma"
+    authors:
+      - "Vance Faber"
+      - "David G. Harris"
+    id: "arxiv:1604.07035"
+    type: paper
+    location: "https://arxiv.org/abs/1604.07035"
+    relationship: background
+    note: "Open-access preprint arXiv:1604.07035v4 (2017-10-18), read in full text (TeX and PDF); poses §7 Question 3 settled affirmatively here (separately from printed formula defects)."
+  - title: "Hypergraph Versals"
+    authors:
+      - "Vance Faber"
+      - "Noah Streib"
+    id: "arxiv:1602.01770"
+    type: paper
+    location: "https://arxiv.org/abs/1602.01770"
+    relationship: adapts
+    note: "Open-access preprint arXiv:1602.01770v1 (2016-02-04), read in full text (PDF); critical prior art establishing the {S_n, bar(S)_n, C_4} equality classification in the d = 2 ordinary-weight ({1, 2}) case, extended here to all d >= 2 and general strictly increasing positive g."
+  - title: "Matching is as easy as matrix inversion"
+    authors:
+      - "Ketan Mulmuley"
+      - "Umesh V. Vazirani"
+      - "Vijay V. Vazirani"
+    id: "doi:10.1007/BF02579206"
+    type: paper
+    location: "https://doi.org/10.1007/BF02579206"
+    relationship: background
+    note: "Original Isolation Lemma (Combinatorica 7(1):105-113, 1987, Zbl 0632.68041). Metadata and zbMATH summary verified; paywalled publisher PDF not read directly."
+  - title: "Randomness-optimal unique element isolation with applications to perfect matching and related problems"
+    authors:
+      - "Suresh Chari"
+      - "Pankaj Rohatgi"
+      - "Aravind Srinivasan"
+    id: "doi:10.1137/S0097539793250330"
+    type: paper
+    location: "https://doi.org/10.1137/S0097539793250330"
+    relationship: background
+    note: "Randomness-complexity background for the Isolation Lemma (SIAM J. Comput. 24(5):1036-1050, 1995, Zbl 0845.68052). Metadata and zbMATH summary verified; paywalled publisher PDF not read directly."
+
+  - title: "A quasisymmetric function for matroids"
+    authors:
+      - "Louis J. Billera"
+      - "Ning Jia"
+      - "Victor Reiner"
+    id: "doi:10.1016/j.ejc.2008.12.007"
+    type: paper
+    location: "https://arxiv.org/abs/math/0606646"
+    relationship: background
+    note: "Neighboring matroid-basis counting invariant F(M, x) (European J. Combin. 30(8):1727-1757, 2009; arXiv:math/0606646v4, 2020; pp. 1-10 of open-access arXiv PDF read directly; paywalled journal printing not read directly). Proposition 2.1, Definition 2.3, and Theorem 3.1 directly give |Z(C_4, d, g)| = [d(d-1)]^2 for U_{1,2} oplus U_{1,2}."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4.35 + Mathlib formalization proving all 8 of 8 compared theorems in comparator.json unconditionally (zero external Lean barriers; IsolationExtremals/Verify.lean checks axioms on all 8 public proved theorems in IsolationExtremals; IsolationExtremals/Sanity.lean provides 8 hypothesis-satisfiability witnesses and 28 affirmative and negative tests covering all 14 specification definitions; Solution.lean and the proved library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 8 intentional Palomar Comparator sorry placeholders)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4.35.0 kernel checking (lake build and IsolationExtremals/Verify.lean axiom checks on Solution.lean and the proved library, while Challenge.lean holds Palomar Comparator sorry placeholders; mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission); raw prompt and session transcripts are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build VM"
+      prompting_notes: "Statement-first pure-kernel Lean 4.35 + Mathlib formalization; raw prompt transcripts and session logs are not archived in this repository."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author handled problem selection, workflow operation, and release curation without manually authoring or refereeing the proofs; AI systems handled Lean 4 formalization and automated statement-fidelity checking documented in IsolationExtremals/fidelity.json, while the Lean 4.35.0 kernel (via lake build and IsolationExtremals/Verify.lean) performed mechanical proof checking (with Palomar Comparator verification running after submission). Raw prompt and session transcripts are unrecorded in this archive. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None. All 8 of 8 compared theorems are proved unconditionally in pure-kernel Lean 4.35 with zero external Lean barriers."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "An automated statement-fidelity assessment examines all 8 compared formal theorem statements, all 14 project-local specification definitions in Challenge.lean, and the Sanity.lean tests (8 hypothesis-satisfiability witnesses plus 28 affirmative and negative tests covering every definition), mapping and comparing the formal statements against the companion informal mathematical statements in IsolationExtremals/fidelity.json. Mechanically, the Lean 4.35.0 kernel (lake build and IsolationExtremals/Verify.lean covering all 8 public proved theorems) verifies zero sorry in Solution.lean and the proved library, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "IsolationExtremals"
+  theorems:
+    - name: "isolatingSet_minEdges"
+      informal: "Under positive vertex scores g > 0, passing to the clutter minEdges H of inclusion-minimal edges preserves nonemptiness and the isolating set Z(H, d, g)."
+    - name: "faber_harris_layerOne_bound"
+      informal: "Faber-Harris layer-one Isolation Lemma bound (arXiv:2607.06171v1, Theorem 5 & §5): |Z(H, D, g) cap W_1| >= N(D-1)^{N-1}."
+    - name: "faber_harris_total_bound"
+      informal: "Faber-Harris total Isolation Lemma bound (arXiv:2607.06171v1, Theorem 1 & §5): |Z(H, D, g)| >= N sum_{j=0}^{D-1} j^{N-1}."
+    - name: "extremalClutters_attain_bound"
+      informal: "Every extremal clutter S_N, bar(S)_N, or C_4 (N = 4, via Nicomachus's identity) attains |Z(H, D, g)| = N sum_{j=0}^{D-1} j^{N-1} for all N, D >= 2 and strictly increasing positive g."
+    - name: "isolation_equality_classification"
+      informal: "All-d, general-weight equality classification extending Faber-Streib (arXiv:1602.01770v1): |Z(H, D, g)| = N sum_{j=0}^{D-1} j^{N-1} if and only if minEdges H is S_N, bar(S)_N, or C_4."
+    - name: "strictLayerOne_isolation_lower_bound"
+      informal: "Universal restriction X = W_1 \\ {0^N} satisfies |Z(H, D, g) cap X| >= N(D-1)^{N-1} for all N, D >= 2, nonempty H, and strictly increasing positive g."
+    - name: "singleton_attains_layerOne_and_strictLayerOne"
+      informal: "The singleton clutter S_N attains exact count N(D-1)^{N-1} on both W_1 and X = W_1 \\ {0^N}."
+    - name: "strictLayerOne_improves_conditioning"
+      informal: "Affirmative resolution of Faber-Harris arXiv:1604.07035v4 §7(3) prose question: |W_1| = D^N - (D-1)^N, |X| = D^N - (D-1)^N - 1 > 0, and X strictly improves worst-case isolation probability over W_1 for every N, D >= 2."

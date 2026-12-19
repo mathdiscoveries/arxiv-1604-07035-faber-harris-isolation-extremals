@@ -1,0 +1,1131 @@
+{
+  "status": "PASS",
+  "verify_file": "IsolationExtremals/Verify.lean",
+  "print_axioms_statements": 8,
+  "kernel_bound": true,
+  "spec_footguns": [],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 8,
+    "exact_lean_claims": 8,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 8,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "IsolationExtremals",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "IsolationExtremals/Sanity.lean",
+  "source_files": 7,
+  "sources_sha256": "f608029d8dcf8708ea63170dd7aef5abcf4cd5963280024d607763d5638fd5e7",
+  "per_file_sha256": {
+    "IsolationExtremals.lean": "3cfc1b3d2d608d81d056c5240afbdce44aa8cc5955c797fa466f12a1d3338eee",
+    "IsolationExtremals/Charging.lean": "09a0259c97d5de1b806afc94f2c58896bdc341200e46eff4964ddd3832722395",
+    "IsolationExtremals/Defs.lean": "eb5dc766f4a0eee7958be6f3eb5f7c5adff22491bd963323dbeda77ed4c9d51d",
+    "IsolationExtremals/Extremals.lean": "c0e7a84d3e4656ee95cf5d0cb9bafe3f3c66658a307bccca58d0c04d3b2821df",
+    "IsolationExtremals/Rigidity.lean": "26a1e9d16c511c71f222708b7b820c87f77b266eeaf96d30090fd326d116f255",
+    "IsolationExtremals/Sanity.lean": "d676871de563c67ed35c65e418717289c852b6cdf14b56862af73d83739adc40",
+    "IsolationExtremals/Verify.lean": "9814c4709d3bc88a07024cae11ab473bb64981f056171416d142f6232768ca03"
+  },
+  "inputs_sha256": {
+    "IsolationExtremals/Verify.lean": "9814c4709d3bc88a07024cae11ab473bb64981f056171416d142f6232768ca03",
+    "IsolationExtremals.lean": "3cfc1b3d2d608d81d056c5240afbdce44aa8cc5955c797fa466f12a1d3338eee",
+    "IsolationExtremals/Charging.lean": "09a0259c97d5de1b806afc94f2c58896bdc341200e46eff4964ddd3832722395",
+    "IsolationExtremals/Defs.lean": "eb5dc766f4a0eee7958be6f3eb5f7c5adff22491bd963323dbeda77ed4c9d51d",
+    "IsolationExtremals/Extremals.lean": "c0e7a84d3e4656ee95cf5d0cb9bafe3f3c66658a307bccca58d0c04d3b2821df",
+    "IsolationExtremals/Rigidity.lean": "26a1e9d16c511c71f222708b7b820c87f77b266eeaf96d30090fd326d116f255",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "772805abbf3cba09c7295d0c2bf48a99337e1fa5dfcacb0c8db67f5377ed8a32"
+  },
+  "per_file_code_signatures": {
+    "IsolationExtremals.lean": {
+      "code_sha256": "2b7e5cf0b51ee18b6c6da4212e6381c7d419cb7a6fc263d624204abcef64b6a0",
+      "code_lines": 5,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IsolationExtremals/Charging.lean": {
+      "code_sha256": "f15425c8dcc780c9ce6777eef75a132fac77d4b2c8bcfd9341b0d4193767090e",
+      "code_lines": 1384,
+      "doc_slots": [
+        [
+          26,
+          false,
+          "mod_doc"
+        ],
+        [
+          28,
+          false,
+          "mod_doc"
+        ],
+        [
+          109,
+          false,
+          "mod_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          207,
+          false,
+          "decl_doc"
+        ],
+        [
+          288,
+          false,
+          "mod_doc"
+        ],
+        [
+          447,
+          false,
+          "decl_doc"
+        ],
+        [
+          505,
+          false,
+          "decl_doc"
+        ],
+        [
+          819,
+          false,
+          "decl_doc"
+        ],
+        [
+          1093,
+          false,
+          "mod_doc"
+        ],
+        [
+          1274,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IsolationExtremals/Defs.lean": {
+      "code_sha256": "e730db0c061a6ac748a5276fd5d3f7be03f918e4d93aea7c5d67557196ef32ef",
+      "code_lines": 43,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IsolationExtremals/Extremals.lean": {
+      "code_sha256": "c8aa535a08f7e25758cc0a925f6a75c65af5cc5c31378fb7bc9cefd72de6a6da",
+      "code_lines": 737,
+      "doc_slots": [
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          21,
+          false,
+          "mod_doc"
+        ],
+        [
+          217,
+          false,
+          "mod_doc"
+        ],
+        [
+          311,
+          false,
+          "mod_doc"
+        ],
+        [
+          491,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IsolationExtremals/Rigidity.lean": {
+      "code_sha256": "19d4cba6e989deb78f57f5e4282fadf8aa045e25607090cc83b8259a7808c6b9",
+      "code_lines": 1652,
+      "doc_slots": [
+        [
+          22,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "mod_doc"
+        ],
+        [
+          265,
+          false,
+          "mod_doc"
+        ],
+        [
+          284,
+          false,
+          "decl_doc"
+        ],
+        [
+          309,
+          false,
+          "mod_doc"
+        ],
+        [
+          513,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IsolationExtremals/Sanity.lean": {
+      "code_sha256": "07245c11cab945a46c470c4ba99f414e0e072fad814bafa2c6a810fa85ad8c2d",
+      "code_lines": 208,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "mod_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "IsolationExtremals/Verify.lean": {
+      "code_sha256": "83396ab426436cdb18a83163c7e5c61b2d36af7304e0a5fd1a4732e8d10134f9",
+      "code_lines": 10,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "772805abbf3cba09c7295d0c2bf48a99337e1fa5dfcacb0c8db67f5377ed8a32",
+    "lakefile.toml": "a8028e3a6f4cdb1966d0b387e3a3a2ac1df9dfe7a7db2eceee136f76a6e7df40"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "IsolationExtremals.Sanity.sanity_neg_layerOne_allOne",
+      "IsolationExtremals.Sanity.sanity_pos_coSingletonHypergraph_eq_S2",
+      "IsolationExtremals.Sanity.sanity_neg_coSingletonHypergraph_S3",
+      "IsolationExtremals.Sanity.sanity_neg_singletonHypergraph_notMem",
+      "IsolationExtremals.Sanity.sanity_pos_isMinEdge_S2",
+      "IsolationExtremals.Sanity.faber_harris_layerOne_bound_nonvacuous",
+      "IsolationExtremals.Sanity.sanity_neg_strictLayerOne_allZero",
+      "IsolationExtremals.Sanity.sanity_pos_isExtremalClutter_C4",
+      "IsolationExtremals.Sanity.sanity_pos_edgeWeight_singleton",
+      "IsolationExtremals.Sanity.sanity_neg_isExtremalClutter_singleEdge",
+      "IsolationExtremals.Sanity.sanity_neg_layerOneIsoBound_ne",
+      "IsolationExtremals.Sanity.sanity_neg_minEdges_excludes_superset",
+      "IsolationExtremals.Sanity.sanity_neg_isClutter_nested",
+      "IsolationExtremals.Sanity.isolation_equality_classification_nonvacuous",
+      "IsolationExtremals.Sanity.sanity_pos_isFourCycle_canonical",
+      "IsolationExtremals.Sanity.sanity_neg_totalIsoBound_ne",
+      "IsolationExtremals.Sanity.sanity_pos_singletonHypergraph_mem",
+      "IsolationExtremals.Sanity.isolatingSet_minEdges_nonvacuous",
+      "IsolationExtremals.Sanity.strictLayerOne_isolation_lower_bound_nonvacuous",
+      "IsolationExtremals.Sanity.sanity_neg_isMinEdge_S2",
+      "IsolationExtremals.Sanity.extremalClutters_attain_bound_nonvacuous",
+      "IsolationExtremals.Sanity.sanity_pos_isClutter_S2",
+      "IsolationExtremals.Sanity.sanity_neg_isolatingSet_notMem",
+      "IsolationExtremals.Sanity.sanity_pos_strictLayerOne_w01",
+      "IsolationExtremals.Sanity.strictLayerOne_improves_conditioning_nonvacuous",
+      "IsolationExtremals.Sanity.sanity_neg_edgeWeight_nonzero",
+      "IsolationExtremals.Sanity.sanity_neg_isFourCycle_S3",
+      "IsolationExtremals.Sanity.sanity_pos_totalIsoBound_n4_d3",
+      "IsolationExtremals.Sanity.singleton_attains_layerOne_and_strictLayerOne_nonvacuous",
+      "IsolationExtremals.Sanity.sanity_pos_minEdges_drops_superset",
+      "IsolationExtremals.Sanity.sanity_pos_isIsolating_S2",
+      "IsolationExtremals.Sanity.sanity_pos_isolatingSet_mem",
+      "IsolationExtremals.Sanity.sanity_neg_isIsolating_S2_tie",
+      "IsolationExtremals.Sanity.sanity_pos_layerOneIsoBound_n3_d3",
+      "IsolationExtremals.Sanity.sanity_pos_layerOne_allZero",
+      "IsolationExtremals.Sanity.faber_harris_total_bound_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 8,
+    "positive_tests": 14,
+    "negative_tests": 14,
+    "errors": []
+  },
+  "declarations_verified": 8,
+  "axioms_stdout_sha256": "b4b223f899864efe1649eafbc92f9724d19d00a1906cd931a688128e208afb17",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "IsolationExtremals.isolatingSet_minEdges": "∀ {n d : Nat} (H : Finset (Finset (Fin n))) (g : Fin d → Real),   (∀ (a : Fin d), Real.instLT.lt 0 (g a)) →     And (IsolationExtremals.IsClutter (IsolationExtremals.minEdges H))       (And (H.Nonempty → (IsolationExtremals.minEdges H).Nonempty)         (Eq (IsolationExtremals.isolatingSet (IsolationExtremals.minEdges H) g) (IsolationExtremals.isolatingSet H g)))",
+      "IsolationExtremals.faber_harris_layerOne_bound": "∀ {n d : Nat} (H : Finset (Finset (Fin (instHAdd.hAdd n 1)))),   H.Nonempty →     ∀ (g : Fin (instHAdd.hAdd d 1) → Real),       StrictMono g →         (∀ (a : Fin (instHAdd.hAdd d 1)), Real.instLT.lt 0 (g a)) →           instLENat.le (IsolationExtremals.layerOneIsoBound n d)             (Finset.instInter.inter (IsolationExtremals.isolatingSet H g) (IsolationExtremals.layerOne n d)).card",
+      "IsolationExtremals.faber_harris_total_bound": "∀ {n d : Nat} (H : Finset (Finset (Fin (instHAdd.hAdd n 1)))),   H.Nonempty →     ∀ (g : Fin (instHAdd.hAdd d 1) → Real),       StrictMono g →         (∀ (a : Fin (instHAdd.hAdd d 1)), Real.instLT.lt 0 (g a)) →           instLENat.le (IsolationExtremals.totalIsoBound n d) (IsolationExtremals.isolatingSet H g).card",
+      "IsolationExtremals.extremalClutters_attain_bound": "∀ {n d : Nat},   instLENat.le 1 n →     instLENat.le 1 d →       ∀ (H : Finset (Finset (Fin (instHAdd.hAdd n 1)))),         IsolationExtremals.IsExtremalClutter H →           ∀ (g : Fin (instHAdd.hAdd d 1) → Real),             StrictMono g →               (∀ (a : Fin (instHAdd.hAdd d 1)), Real.instLT.lt 0 (g a)) →                 Eq (IsolationExtremals.isolatingSet H g).card (IsolationExtremals.totalIsoBound n d)",
+      "IsolationExtremals.isolation_equality_classification": "∀ {n d : Nat},   instLENat.le 1 n →     instLENat.le 1 d →       ∀ (H : Finset (Finset (Fin (instHAdd.hAdd n 1)))),         H.Nonempty →           ∀ (g : Fin (instHAdd.hAdd d 1) → Real),             StrictMono g →               (∀ (a : Fin (instHAdd.hAdd d 1)), Real.instLT.lt 0 (g a)) →                 Iff (Eq (IsolationExtremals.isolatingSet H g).card (IsolationExtremals.totalIsoBound n d))                   (IsolationExtremals.IsExtremalClutter (IsolationExtremals.minEdges H))",
+      "IsolationExtremals.strictLayerOne_isolation_lower_bound": "∀ {n d : Nat},   instLENat.le 1 n →     instLENat.le 1 d →       ∀ (H : Finset (Finset (Fin (instHAdd.hAdd n 1)))),         H.Nonempty →           ∀ (g : Fin (instHAdd.hAdd d 1) → Real),             StrictMono g →               (∀ (a : Fin (instHAdd.hAdd d 1)), Real.instLT.lt 0 (g a)) →                 instLENat.le (IsolationExtremals.layerOneIsoBound n d)                   (Finset.instInter.inter (IsolationExtremals.isolatingSet H g)                       (IsolationExtremals.strictLayerOne n d)).card",
+      "IsolationExtremals.singleton_attains_layerOne_and_strictLayerOne": "∀ {n d : Nat},   instLENat.le 1 n →     instLENat.le 1 d →       ∀ (g : Fin (instHAdd.hAdd d 1) → Real),         StrictMono g →           (∀ (a : Fin (instHAdd.hAdd d 1)), Real.instLT.lt 0 (g a)) →             And               (Eq                 (Finset.instInter.inter                     (IsolationExtremals.isolatingSet (IsolationExtremals.singletonHypergraph (instHAdd.hAdd n 1)) g)                     (IsolationExtremals.layerOne n d)).card                 (IsolationExtremals.layerOneIsoBound n d))               (Eq                 (Finset.instInter.inter                     (IsolationExtremals.isolatingSet (IsolationExtremals.singletonHypergraph (instHAdd.hAdd n 1)) g)                     (IsolationExtremals.strictLayerOne n d)).card                 (IsolationExtremals.layerOneIsoBound n d))",
+      "IsolationExtremals.strictLayerOne_improves_conditioning": "∀ {n d : Nat},   instLENat.le 1 n →     instLENat.le 1 d →       ∀ (H : Finset (Finset (Fin (instHAdd.hAdd n 1)))),         H.Nonempty →           ∀ (g : Fin (instHAdd.hAdd d 1) → Real),             StrictMono g →               (∀ (a : Fin (instHAdd.hAdd d 1)), Real.instLT.lt 0 (g a)) →                 And (instLTNat.lt 0 (IsolationExtremals.strictLayerOne n d).card)                   (And                     (Eq (instHAdd.hAdd (IsolationExtremals.strictLayerOne n d).card 1)                       (IsolationExtremals.layerOne n d).card)                     (And                       (Eq (instHAdd.hAdd (IsolationExtremals.layerOne n d).card (instHPow.hPow d (instHAdd.hAdd n 1)))                         (instHPow.hPow (instHAdd.hAdd d 1) (instHAdd.hAdd n 1)))                       (And                         (Eq                           (instHAdd.hAdd                             (instHAdd.hAdd (IsolationExtremals.strictLayerOne n d).card                               (instHPow.hPow d (instHAdd.hAdd n 1)))                             1)                           (instHPow.hPow (instHAdd.hAdd d 1) (instHAdd.hAdd n 1)))                         (instLTNat.lt                           (instHMul.hMul                             (Finset.instInter.inter                                 (IsolationExtremals.isolatingSet                                   (IsolationExtremals.singletonHypergraph (instHAdd.hAdd n 1)) g)                                 (IsolationExtremals.layerOne n d)).card                             (IsolationExtremals.strictLayerOne n d).card)                           (instHMul.hMul                             (Finset.instInter.inter (IsolationExtremals.isolatingSet H g)                                 (IsolationExtremals.strictLayerOne n d)).card                             (IsolationExtremals.layerOne n d).card)))))"
+    },
+    "verify_axiom_queries_count": 8,
+    "trusted_definition_surface": [
+      "IsolationExtremals.IsClutter (IsolationExtremals.Defs)",
+      "IsolationExtremals.IsExtremalClutter (IsolationExtremals.Defs)",
+      "IsolationExtremals.IsFourCycle (IsolationExtremals.Defs)",
+      "IsolationExtremals.IsFourCycle._proof_1 (IsolationExtremals.Defs)",
+      "IsolationExtremals.IsIsolating (IsolationExtremals.Defs)",
+      "IsolationExtremals.IsMinEdge (IsolationExtremals.Defs)",
+      "IsolationExtremals.coSingletonHypergraph (IsolationExtremals.Defs)",
+      "IsolationExtremals.edgeWeight (IsolationExtremals.Defs)",
+      "IsolationExtremals.isolatingSet (IsolationExtremals.Defs)",
+      "IsolationExtremals.layerOne (IsolationExtremals.Defs)",
+      "IsolationExtremals.layerOne._proof_1 (IsolationExtremals.Defs)",
+      "IsolationExtremals.layerOneIsoBound (IsolationExtremals.Defs)",
+      "IsolationExtremals.minEdges (IsolationExtremals.Defs)",
+      "IsolationExtremals.singletonHypergraph (IsolationExtremals.Defs)",
+      "IsolationExtremals.strictLayerOne (IsolationExtremals.Defs)",
+      "IsolationExtremals.totalIsoBound (IsolationExtremals.Defs)"
+    ],
+    "custom_definition_count": 16,
+    "spec_comparator_checked": 22,
+    "spec_comparator_theorems_checked": 8,
+    "spec_comparator_definitions_checked": 14,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "IsolationExtremals.isolatingSet_minEdges": "∀ {n d : ℕ} (H : Finset (Finset (Fin n))) (g : Fin d → ℝ), (∀ (a : Fin d), 0 < g a) → IsolationExtremals.IsClutter (IsolationExtremals.minEdges H) ∧ (H.Nonempty → (IsolationExtremals.minEdges H).Nonempty) ∧ IsolationExtremals.isolatingSet (IsolationExtremals.minEdges H) g = IsolationExtremals.isolatingSet H g",
+      "IsolationExtremals.faber_harris_layerOne_bound": "∀ {n d : ℕ} (H : Finset (Finset (Fin (n + 1)))), H.Nonempty → ∀ (g : Fin (d + 1) → ℝ), StrictMono g → (∀ (a : Fin (d + 1)), 0 < g a) → IsolationExtremals.layerOneIsoBound n d ≤ (IsolationExtremals.isolatingSet H g ∩ IsolationExtremals.layerOne n d).card",
+      "IsolationExtremals.faber_harris_total_bound": "∀ {n d : ℕ} (H : Finset (Finset (Fin (n + 1)))), H.Nonempty → ∀ (g : Fin (d + 1) → ℝ), StrictMono g → (∀ (a : Fin (d + 1)), 0 < g a) → IsolationExtremals.totalIsoBound n d ≤ (IsolationExtremals.isolatingSet H g).card",
+      "IsolationExtremals.extremalClutters_attain_bound": "∀ {n d : ℕ}, 1 ≤ n → 1 ≤ d → ∀ (H : Finset (Finset (Fin (n + 1)))), IsolationExtremals.IsExtremalClutter H → ∀ (g : Fin (d + 1) → ℝ), StrictMono g → (∀ (a : Fin (d + 1)), 0 < g a) → (IsolationExtremals.isolatingSet H g).card = IsolationExtremals.totalIsoBound n d",
+      "IsolationExtremals.isolation_equality_classification": "∀ {n d : ℕ}, 1 ≤ n → 1 ≤ d → ∀ (H : Finset (Finset (Fin (n + 1)))), H.Nonempty → ∀ (g : Fin (d + 1) → ℝ), StrictMono g → (∀ (a : Fin (d + 1)), 0 < g a) → ((IsolationExtremals.isolatingSet H g).card = IsolationExtremals.totalIsoBound n d ↔ IsolationExtremals.IsExtremalClutter (IsolationExtremals.minEdges H))",
+      "IsolationExtremals.strictLayerOne_isolation_lower_bound": "∀ {n d : ℕ}, 1 ≤ n → 1 ≤ d → ∀ (H : Finset (Finset (Fin (n + 1)))), H.Nonempty → ∀ (g : Fin (d + 1) → ℝ), StrictMono g → (∀ (a : Fin (d + 1)), 0 < g a) → IsolationExtremals.layerOneIsoBound n d ≤ (IsolationExtremals.isolatingSet H g ∩ IsolationExtremals.strictLayerOne n d).card",
+      "IsolationExtremals.singleton_attains_layerOne_and_strictLayerOne": "∀ {n d : ℕ}, 1 ≤ n → 1 ≤ d → ∀ (g : Fin (d + 1) → ℝ), StrictMono g → (∀ (a : Fin (d + 1)), 0 < g a) → (IsolationExtremals.isolatingSet (IsolationExtremals.singletonHypergraph (n + 1)) g ∩ IsolationExtremals.layerOne n d).card = IsolationExtremals.layerOneIsoBound n d ∧ (IsolationExtremals.isolatingSet (IsolationExtremals.singletonHypergraph (n + 1)) g ∩ IsolationExtremals.strictLayerOne n d).card = IsolationExtremals.layerOneIsoBound n d",
+      "IsolationExtremals.strictLayerOne_improves_conditioning": "∀ {n d : ℕ}, 1 ≤ n → 1 ≤ d → ∀ (H : Finset (Finset (Fin (n + 1)))), H.Nonempty → ∀ (g : Fin (d + 1) → ℝ), StrictMono g → (∀ (a : Fin (d + 1)), 0 < g a) → 0 < (IsolationExtremals.strictLayerOne n d).card ∧ (IsolationExtremals.strictLayerOne n d).card + 1 = (IsolationExtremals.layerOne n d).card ∧ (IsolationExtremals.layerOne n d).card + d ^ (n + 1) = (d + 1) ^ (n + 1) ∧ (IsolationExtremals.strictLayerOne n d).card + d ^ (n + 1) + 1 = (d + 1) ^ (n + 1) ∧ (IsolationExtremals.isolatingSet (IsolationExtremals.singletonHypergraph (n + 1)) g ∩ IsolationExtremals.layerOne n d).card * (IsolationExtremals.strictLayerOne n d).card < (IsolationExtremals.isolatingSet H g ∩ IsolationExtremals.strictLayerOne n d).card * (IsolationExtremals.layerOne n d).card"
+    },
+    "statement_sha256": {
+      "IsolationExtremals.isolatingSet_minEdges": "70bc73da7bed1c928cc50f0ecfd8a56ea1f0f6b6cdbbaa9cdb13c8a7448eb3b8",
+      "IsolationExtremals.faber_harris_layerOne_bound": "fcca7dfd1020061c4c5ff6c0f296bf3bc3061c1a9f9834ed4c4ae6758886d824",
+      "IsolationExtremals.faber_harris_total_bound": "5c401fef33ed1b523fd46bb778167f831fdd93dbe4409549de84471fa3fcc69f",
+      "IsolationExtremals.extremalClutters_attain_bound": "a8bc1f01c2fdaebe4d2de434c72b12ce40ff45ab21a0a4bc3fcce06b076f61a8",
+      "IsolationExtremals.isolation_equality_classification": "b1ead7f742211c9c3433de8d085f6853dba7b9b74e9db8117c8b5a71176d0142",
+      "IsolationExtremals.strictLayerOne_isolation_lower_bound": "98ad4bc2ff7233d6cd418e33f561db5a81591a775baea3ebc2f053f2a6c0d5f0",
+      "IsolationExtremals.singleton_attains_layerOne_and_strictLayerOne": "a2aef6c12ed27193bbb069cc6cd94397dc403616fe9853b67ae66e49bcdbcfac",
+      "IsolationExtremals.strictLayerOne_improves_conditioning": "cd6b62a95c6625001f50bdbec37f94ace57deed386448c5bf85c9f168588fc64"
+    },
+    "binders": {
+      "IsolationExtremals.isolatingSet_minEdges": 5,
+      "IsolationExtremals.faber_harris_layerOne_bound": 7,
+      "IsolationExtremals.faber_harris_total_bound": 7,
+      "IsolationExtremals.extremalClutters_attain_bound": 9,
+      "IsolationExtremals.isolation_equality_classification": 9,
+      "IsolationExtremals.strictLayerOne_isolation_lower_bound": 9,
+      "IsolationExtremals.singleton_attains_layerOne_and_strictLayerOne": 7,
+      "IsolationExtremals.strictLayerOne_improves_conditioning": 9
+    },
+    "witness_coverage": {
+      "IsolationExtremals.isolatingSet_minEdges": "required",
+      "IsolationExtremals.faber_harris_layerOne_bound": "required",
+      "IsolationExtremals.faber_harris_total_bound": "required",
+      "IsolationExtremals.extremalClutters_attain_bound": "required",
+      "IsolationExtremals.isolation_equality_classification": "required",
+      "IsolationExtremals.strictLayerOne_isolation_lower_bound": "required",
+      "IsolationExtremals.singleton_attains_layerOne_and_strictLayerOne": "required",
+      "IsolationExtremals.strictLayerOne_improves_conditioning": "required"
+    },
+    "nonvacuity": {
+      "IsolationExtremals.isolatingSet_minEdges": "∃ (n : ℕ) (d : ℕ) (H : Finset (Finset (Fin n))) (g : Fin d → ℝ) (_ : ∀ (a : Fin d), 0 < g a), True",
+      "IsolationExtremals.faber_harris_layerOne_bound": "∃ (n : ℕ) (d : ℕ) (H : Finset (Finset (Fin (n + 1)))) (_ : H.Nonempty) (g : Fin (d + 1) → ℝ) (_ : StrictMono g) (_ : ∀ (a : Fin (d + 1)), 0 < g a), True",
+      "IsolationExtremals.faber_harris_total_bound": "∃ (n : ℕ) (d : ℕ) (H : Finset (Finset (Fin (n + 1)))) (_ : H.Nonempty) (g : Fin (d + 1) → ℝ) (_ : StrictMono g) (_ : ∀ (a : Fin (d + 1)), 0 < g a), True",
+      "IsolationExtremals.extremalClutters_attain_bound": "∃ (n : ℕ) (d : ℕ) (_ : 1 ≤ n) (_ : 1 ≤ d) (H : Finset (Finset (Fin (n + 1)))) (_ : IsolationExtremals.IsExtremalClutter H) (g : Fin (d + 1) → ℝ) (_ : StrictMono g) (_ : ∀ (a : Fin (d + 1)), 0 < g a), True",
+      "IsolationExtremals.isolation_equality_classification": "∃ (n : ℕ) (d : ℕ) (_ : 1 ≤ n) (_ : 1 ≤ d) (H : Finset (Finset (Fin (n + 1)))) (_ : H.Nonempty) (g : Fin (d + 1) → ℝ) (_ : StrictMono g) (_ : ∀ (a : Fin (d + 1)), 0 < g a), True",
+      "IsolationExtremals.strictLayerOne_isolation_lower_bound": "∃ (n : ℕ) (d : ℕ) (_ : 1 ≤ n) (_ : 1 ≤ d) (H : Finset (Finset (Fin (n + 1)))) (_ : H.Nonempty) (g : Fin (d + 1) → ℝ) (_ : StrictMono g) (_ : ∀ (a : Fin (d + 1)), 0 < g a), True",
+      "IsolationExtremals.singleton_attains_layerOne_and_strictLayerOne": "∃ (n : ℕ) (d : ℕ) (_ : 1 ≤ n) (_ : 1 ≤ d) (g : Fin (d + 1) → ℝ) (_ : StrictMono g) (_ : ∀ (a : Fin (d + 1)), 0 < g a), True",
+      "IsolationExtremals.strictLayerOne_improves_conditioning": "∃ (n : ℕ) (d : ℕ) (_ : 1 ≤ n) (_ : 1 ≤ d) (H : Finset (Finset (Fin (n + 1)))) (_ : H.Nonempty) (g : Fin (d + 1) → ℝ) (_ : StrictMono g) (_ : ∀ (a : Fin (d + 1)), 0 < g a), True"
+    },
+    "witnesses": {
+      "IsolationExtremals.extremalClutters_attain_bound": [
+        "IsolationExtremals.Sanity.extremalClutters_attain_bound_nonvacuous"
+      ],
+      "IsolationExtremals.faber_harris_layerOne_bound": [
+        "IsolationExtremals.Sanity.faber_harris_layerOne_bound_nonvacuous",
+        "IsolationExtremals.Sanity.faber_harris_total_bound_nonvacuous"
+      ],
+      "IsolationExtremals.faber_harris_total_bound": [
+        "IsolationExtremals.Sanity.faber_harris_layerOne_bound_nonvacuous",
+        "IsolationExtremals.Sanity.faber_harris_total_bound_nonvacuous"
+      ],
+      "IsolationExtremals.isolatingSet_minEdges": [
+        "IsolationExtremals.Sanity.isolatingSet_minEdges_nonvacuous"
+      ],
+      "IsolationExtremals.isolation_equality_classification": [
+        "IsolationExtremals.Sanity.isolation_equality_classification_nonvacuous",
+        "IsolationExtremals.Sanity.strictLayerOne_improves_conditioning_nonvacuous",
+        "IsolationExtremals.Sanity.strictLayerOne_isolation_lower_bound_nonvacuous"
+      ],
+      "IsolationExtremals.singleton_attains_layerOne_and_strictLayerOne": [
+        "IsolationExtremals.Sanity.singleton_attains_layerOne_and_strictLayerOne_nonvacuous"
+      ],
+      "IsolationExtremals.strictLayerOne_improves_conditioning": [
+        "IsolationExtremals.Sanity.isolation_equality_classification_nonvacuous",
+        "IsolationExtremals.Sanity.strictLayerOne_improves_conditioning_nonvacuous",
+        "IsolationExtremals.Sanity.strictLayerOne_isolation_lower_bound_nonvacuous"
+      ],
+      "IsolationExtremals.strictLayerOne_isolation_lower_bound": [
+        "IsolationExtremals.Sanity.isolation_equality_classification_nonvacuous",
+        "IsolationExtremals.Sanity.strictLayerOne_improves_conditioning_nonvacuous",
+        "IsolationExtremals.Sanity.strictLayerOne_isolation_lower_bound_nonvacuous"
+      ]
+    },
+    "surface": [
+      "IsolationExtremals.isolatingSet",
+      "IsolationExtremals.IsIsolating",
+      "IsolationExtremals.IsMinEdge",
+      "IsolationExtremals.edgeWeight",
+      "IsolationExtremals.minEdges",
+      "IsolationExtremals.IsClutter",
+      "IsolationExtremals.layerOne",
+      "IsolationExtremals.layerOneIsoBound",
+      "IsolationExtremals.totalIsoBound",
+      "IsolationExtremals.IsExtremalClutter",
+      "IsolationExtremals.IsFourCycle",
+      "IsolationExtremals.coSingletonHypergraph",
+      "IsolationExtremals.singletonHypergraph",
+      "IsolationExtremals.strictLayerOne"
+    ],
+    "domain_model_surface": [
+      "IsolationExtremals.isolatingSet",
+      "IsolationExtremals.IsIsolating",
+      "IsolationExtremals.IsMinEdge",
+      "IsolationExtremals.edgeWeight",
+      "IsolationExtremals.minEdges",
+      "IsolationExtremals.IsClutter",
+      "IsolationExtremals.layerOne",
+      "IsolationExtremals.layerOneIsoBound",
+      "IsolationExtremals.totalIsoBound",
+      "IsolationExtremals.IsExtremalClutter",
+      "IsolationExtremals.IsFourCycle",
+      "IsolationExtremals.coSingletonHypergraph",
+      "IsolationExtremals.singletonHypergraph",
+      "IsolationExtremals.strictLayerOne"
+    ],
+    "footguns": [],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IsolationExtremals.layerOne"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_neg_layerOne_allOne",
+        "statement": "(fun (x : Fin 2) => 1) ∉ IsolationExtremals.layerOne 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IsolationExtremals.coSingletonHypergraph",
+          "IsolationExtremals.singletonHypergraph"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_pos_coSingletonHypergraph_eq_S2",
+        "statement": "IsolationExtremals.coSingletonHypergraph 2 = IsolationExtremals.singletonHypergraph 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IsolationExtremals.coSingletonHypergraph"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_neg_coSingletonHypergraph_S3",
+        "statement": "{0} ∉ IsolationExtremals.coSingletonHypergraph 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IsolationExtremals.singletonHypergraph"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_neg_singletonHypergraph_notMem",
+        "statement": "{0, 1} ∉ IsolationExtremals.singletonHypergraph 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IsolationExtremals.IsMinEdge",
+          "IsolationExtremals.singletonHypergraph",
+          "IsolationExtremals.Sanity.gStd",
+          "IsolationExtremals.Sanity.w01"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_pos_isMinEdge_S2",
+        "statement": "IsolationExtremals.IsMinEdge (IsolationExtremals.singletonHypergraph 2) (IsolationExtremals.Sanity.gStd 2) IsolationExtremals.Sanity.w01 {0}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IsolationExtremals.Sanity.faber_harris_layerOne_bound_nonvacuous",
+        "statement": "∃ (n : ℕ) (d : ℕ) (H : Finset (Finset (Fin (n + 1)))) (_ : H.Nonempty) (g : Fin (d + 1) → ℝ) (_ : StrictMono g) (_ : ∀ (a : Fin (d + 1)), 0 < g a), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IsolationExtremals.strictLayerOne"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_neg_strictLayerOne_allZero",
+        "statement": "(fun (x : Fin 2) => 0) ∉ IsolationExtremals.strictLayerOne 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IsolationExtremals.IsExtremalClutter"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_pos_isExtremalClutter_C4",
+        "statement": "IsolationExtremals.IsExtremalClutter {{0, 1}, {1, 2}, {2, 3}, {3, 0}}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IsolationExtremals.edgeWeight",
+          "IsolationExtremals.Sanity.gStd",
+          "IsolationExtremals.Sanity.w01"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_pos_edgeWeight_singleton",
+        "statement": "IsolationExtremals.edgeWeight (IsolationExtremals.Sanity.gStd 2) IsolationExtremals.Sanity.w01 {0} = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IsolationExtremals.IsExtremalClutter"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_neg_isExtremalClutter_singleEdge",
+        "statement": "¬IsolationExtremals.IsExtremalClutter {{0}}"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IsolationExtremals.layerOneIsoBound"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_neg_layerOneIsoBound_ne",
+        "statement": "IsolationExtremals.layerOneIsoBound 1 1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IsolationExtremals.minEdges"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_neg_minEdges_excludes_superset",
+        "statement": "{0, 1} ∉ IsolationExtremals.minEdges {{0}, {0, 1}}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IsolationExtremals.IsClutter"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_neg_isClutter_nested",
+        "statement": "¬IsolationExtremals.IsClutter {{0}, {0, 1}}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IsolationExtremals.Sanity.isolation_equality_classification_nonvacuous",
+        "statement": "∃ (n : ℕ) (d : ℕ) (_ : 1 ≤ n) (_ : 1 ≤ d) (H : Finset (Finset (Fin (n + 1)))) (_ : H.Nonempty) (g : Fin (d + 1) → ℝ) (_ : StrictMono g) (_ : ∀ (a : Fin (d + 1)), 0 < g a), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IsolationExtremals.IsFourCycle"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_pos_isFourCycle_canonical",
+        "statement": "IsolationExtremals.IsFourCycle {{0, 1}, {1, 2}, {2, 3}, {3, 0}}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IsolationExtremals.totalIsoBound"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_neg_totalIsoBound_ne",
+        "statement": "IsolationExtremals.totalIsoBound 1 1 ≠ 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IsolationExtremals.singletonHypergraph"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_pos_singletonHypergraph_mem",
+        "statement": "{0} ∈ IsolationExtremals.singletonHypergraph 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IsolationExtremals.Sanity.isolatingSet_minEdges_nonvacuous",
+        "statement": "∃ (n : ℕ) (d : ℕ) (x : Finset (Finset (Fin n))) (g : Fin d → ℝ) (_ : ∀ (a : Fin d), 0 < g a), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IsolationExtremals.Sanity.strictLayerOne_isolation_lower_bound_nonvacuous",
+        "statement": "∃ (n : ℕ) (d : ℕ) (_ : 1 ≤ n) (_ : 1 ≤ d) (H : Finset (Finset (Fin (n + 1)))) (_ : H.Nonempty) (g : Fin (d + 1) → ℝ) (_ : StrictMono g) (_ : ∀ (a : Fin (d + 1)), 0 < g a), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IsolationExtremals.IsMinEdge",
+          "IsolationExtremals.singletonHypergraph",
+          "IsolationExtremals.Sanity.gStd",
+          "IsolationExtremals.Sanity.w01"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_neg_isMinEdge_S2",
+        "statement": "¬IsolationExtremals.IsMinEdge (IsolationExtremals.singletonHypergraph 2) (IsolationExtremals.Sanity.gStd 2) IsolationExtremals.Sanity.w01 {1}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IsolationExtremals.IsExtremalClutter"
+        ],
+        "name": "IsolationExtremals.Sanity.extremalClutters_attain_bound_nonvacuous",
+        "statement": "∃ (n : ℕ) (d : ℕ) (_ : 1 ≤ n) (_ : 1 ≤ d) (H : Finset (Finset (Fin (n + 1)))) (_ : IsolationExtremals.IsExtremalClutter H) (g : Fin (d + 1) → ℝ) (_ : StrictMono g) (_ : ∀ (a : Fin (d + 1)), 0 < g a), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IsolationExtremals.IsClutter",
+          "IsolationExtremals.singletonHypergraph"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_pos_isClutter_S2",
+        "statement": "IsolationExtremals.IsClutter (IsolationExtremals.singletonHypergraph 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IsolationExtremals.isolatingSet",
+          "IsolationExtremals.singletonHypergraph",
+          "IsolationExtremals.Sanity.gStd"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_neg_isolatingSet_notMem",
+        "statement": "(fun (x : Fin 2) => 0) ∉ IsolationExtremals.isolatingSet (IsolationExtremals.singletonHypergraph 2) (IsolationExtremals.Sanity.gStd 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IsolationExtremals.strictLayerOne",
+          "IsolationExtremals.Sanity.w01"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_pos_strictLayerOne_w01",
+        "statement": "IsolationExtremals.Sanity.w01 ∈ IsolationExtremals.strictLayerOne 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IsolationExtremals.Sanity.strictLayerOne_improves_conditioning_nonvacuous",
+        "statement": "∃ (n : ℕ) (d : ℕ) (_ : 1 ≤ n) (_ : 1 ≤ d) (H : Finset (Finset (Fin (n + 1)))) (_ : H.Nonempty) (g : Fin (d + 1) → ℝ) (_ : StrictMono g) (_ : ∀ (a : Fin (d + 1)), 0 < g a), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IsolationExtremals.edgeWeight",
+          "IsolationExtremals.Sanity.gStd",
+          "IsolationExtremals.Sanity.w01"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_neg_edgeWeight_nonzero",
+        "statement": "IsolationExtremals.edgeWeight (IsolationExtremals.Sanity.gStd 2) IsolationExtremals.Sanity.w01 {1} ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IsolationExtremals.IsFourCycle",
+          "IsolationExtremals.singletonHypergraph"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_neg_isFourCycle_S3",
+        "statement": "¬IsolationExtremals.IsFourCycle (IsolationExtremals.singletonHypergraph 3)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IsolationExtremals.totalIsoBound"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_pos_totalIsoBound_n4_d3",
+        "statement": "IsolationExtremals.totalIsoBound 3 2 = 36"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IsolationExtremals.Sanity.singleton_attains_layerOne_and_strictLayerOne_nonvacuous",
+        "statement": "∃ (n : ℕ) (d : ℕ) (_ : 1 ≤ n) (_ : 1 ≤ d) (g : Fin (d + 1) → ℝ) (_ : StrictMono g) (_ : ∀ (a : Fin (d + 1)), 0 < g a), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IsolationExtremals.minEdges"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_pos_minEdges_drops_superset",
+        "statement": "IsolationExtremals.minEdges {{0}, {0, 1}} = {{0}}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IsolationExtremals.IsIsolating",
+          "IsolationExtremals.singletonHypergraph",
+          "IsolationExtremals.Sanity.gStd",
+          "IsolationExtremals.Sanity.w01"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_pos_isIsolating_S2",
+        "statement": "IsolationExtremals.IsIsolating (IsolationExtremals.singletonHypergraph 2) (IsolationExtremals.Sanity.gStd 2) IsolationExtremals.Sanity.w01"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IsolationExtremals.isolatingSet",
+          "IsolationExtremals.singletonHypergraph",
+          "IsolationExtremals.Sanity.gStd",
+          "IsolationExtremals.Sanity.w01"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_pos_isolatingSet_mem",
+        "statement": "IsolationExtremals.Sanity.w01 ∈ IsolationExtremals.isolatingSet (IsolationExtremals.singletonHypergraph 2) (IsolationExtremals.Sanity.gStd 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "IsolationExtremals.IsIsolating",
+          "IsolationExtremals.singletonHypergraph",
+          "IsolationExtremals.Sanity.gStd"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_neg_isIsolating_S2_tie",
+        "statement": "¬IsolationExtremals.IsIsolating (IsolationExtremals.singletonHypergraph 2) (IsolationExtremals.Sanity.gStd 2) fun (x : Fin 2) => 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IsolationExtremals.layerOneIsoBound"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_pos_layerOneIsoBound_n3_d3",
+        "statement": "IsolationExtremals.layerOneIsoBound 2 2 = 12"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "IsolationExtremals.layerOne"
+        ],
+        "name": "IsolationExtremals.Sanity.sanity_pos_layerOne_allZero",
+        "statement": "(fun (x : Fin 2) => 0) ∈ IsolationExtremals.layerOne 1 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "IsolationExtremals.Sanity.faber_harris_total_bound_nonvacuous",
+        "statement": "∃ (n : ℕ) (d : ℕ) (H : Finset (Finset (Fin (n + 1)))) (_ : H.Nonempty) (g : Fin (d + 1) → ℝ) (_ : StrictMono g) (_ : ∀ (a : Fin (d + 1)), 0 < g a), True"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "IsolationExtremals.Sanity.sanity_pos_coSingletonHypergraph_eq_S2",
+        "IsolationExtremals.Sanity.sanity_pos_edgeWeight_singleton",
+        "IsolationExtremals.Sanity.sanity_pos_isClutter_S2",
+        "IsolationExtremals.Sanity.sanity_pos_isExtremalClutter_C4",
+        "IsolationExtremals.Sanity.sanity_pos_isFourCycle_canonical",
+        "IsolationExtremals.Sanity.sanity_pos_isIsolating_S2",
+        "IsolationExtremals.Sanity.sanity_pos_isMinEdge_S2",
+        "IsolationExtremals.Sanity.sanity_pos_isolatingSet_mem",
+        "IsolationExtremals.Sanity.sanity_pos_layerOneIsoBound_n3_d3",
+        "IsolationExtremals.Sanity.sanity_pos_layerOne_allZero",
+        "IsolationExtremals.Sanity.sanity_pos_minEdges_drops_superset",
+        "IsolationExtremals.Sanity.sanity_pos_singletonHypergraph_mem",
+        "IsolationExtremals.Sanity.sanity_pos_strictLayerOne_w01",
+        "IsolationExtremals.Sanity.sanity_pos_totalIsoBound_n4_d3"
+      ],
+      "negative": [
+        "IsolationExtremals.Sanity.sanity_neg_coSingletonHypergraph_S3",
+        "IsolationExtremals.Sanity.sanity_neg_edgeWeight_nonzero",
+        "IsolationExtremals.Sanity.sanity_neg_isClutter_nested",
+        "IsolationExtremals.Sanity.sanity_neg_isExtremalClutter_singleEdge",
+        "IsolationExtremals.Sanity.sanity_neg_isFourCycle_S3",
+        "IsolationExtremals.Sanity.sanity_neg_isIsolating_S2_tie",
+        "IsolationExtremals.Sanity.sanity_neg_isMinEdge_S2",
+        "IsolationExtremals.Sanity.sanity_neg_isolatingSet_notMem",
+        "IsolationExtremals.Sanity.sanity_neg_layerOneIsoBound_ne",
+        "IsolationExtremals.Sanity.sanity_neg_layerOne_allOne",
+        "IsolationExtremals.Sanity.sanity_neg_minEdges_excludes_superset",
+        "IsolationExtremals.Sanity.sanity_neg_singletonHypergraph_notMem",
+        "IsolationExtremals.Sanity.sanity_neg_strictLayerOne_allZero",
+        "IsolationExtremals.Sanity.sanity_neg_totalIsoBound_ne"
+      ]
+    }
+  }
+}

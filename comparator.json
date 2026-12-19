@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "IsolationExtremals.isolatingSet_minEdges",
+    "IsolationExtremals.faber_harris_layerOne_bound",
+    "IsolationExtremals.faber_harris_total_bound",
+    "IsolationExtremals.extremalClutters_attain_bound",
+    "IsolationExtremals.isolation_equality_classification",
+    "IsolationExtremals.strictLayerOne_isolation_lower_bound",
+    "IsolationExtremals.singleton_attains_layerOne_and_strictLayerOne",
+    "IsolationExtremals.strictLayerOne_improves_conditioning"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
