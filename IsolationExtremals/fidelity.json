@@ -1,12 +1,12 @@
 {
-  "schema_version": 2,
   "target": "IsolationExtremals",
   "spec_module": "Challenge",
   "spec_sha256": "2a488634e67ae4724e32dda556a07f927809f23624ccf7574a2cb16ac43a05fc",
   "sources_sha256": "f608029d8dcf8708ea63170dd7aef5abcf4cd5963280024d607763d5638fd5e7",
+  "schema_version": 2,
   "verdict": "PASS",
   "blocking_reds": 0,
-  "discipline": "pure-math",
+  "discipline": "tcs",
   "open_problems": [],
   "external_hypotheses": [],
   "scope": {
@@ -14,94 +14,94 @@
     "specification_definitions": 14,
     "compared_theorems": 8,
     "supporting": 0,
-    "note": "axiom_reports counts standalone #print axioms queries in Verify.lean, covering all 8 compared theorems."
+    "note": "scope.supporting = 0 counts non-compared auxiliary theorems outside Challenge.lean included in this audit. No inventory of the unseen library is implied. claims[].is_main marks 4 of the 8 compared theorems as main results (C4, C5, C6, C8) and 4 as non-main supporting/background compared theorems (C1, C2, C3, C7). The axiom report count comes from packet metadata."
   },
   "claims": [
     {
       "claim_id": "C1",
       "informal_statement": "Under positive vertex scores `g > 0`, `minEdges H` is a clutter (nonempty\n   when `H` is nonempty) with the exact same isolating set as `H`.",
-      "lean_theorem": "IsolationExtremals.isolatingSet_minEdges",
-      "lean_statement_sha256": "70bc73da7bed1c928cc50f0ecfd8a56ea1f0f6b6cdbbaa9cdb13c8a7448eb3b8",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
+      "lean_theorem": "IsolationExtremals.isolatingSet_minEdges",
+      "lean_statement_sha256": "70bc73da7bed1c928cc50f0ecfd8a56ea1f0f6b6cdbbaa9cdb13c8a7448eb3b8",
       "witness_coverage": "required",
       "nonvacuous_witness": "IsolationExtremals.Sanity.isolatingSet_minEdges_nonvacuous"
     },
     {
       "claim_id": "C2",
       "informal_statement": "Self-contained proof of Faber–Harris (`arXiv:2607.06171v1`, Theorem 5 & §5):\n   for all `N = n + 1`, `D = d + 1`, nonempty `H`, and strictly increasing\n   positive `g`, `|Z(H, D, g) ∩ W_1| ≥ N (D - 1)^(N - 1)`.",
-      "lean_theorem": "IsolationExtremals.faber_harris_layerOne_bound",
-      "lean_statement_sha256": "fcca7dfd1020061c4c5ff6c0f296bf3bc3061c1a9f9834ed4c4ae6758886d824",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
+      "lean_theorem": "IsolationExtremals.faber_harris_layerOne_bound",
+      "lean_statement_sha256": "fcca7dfd1020061c4c5ff6c0f296bf3bc3061c1a9f9834ed4c4ae6758886d824",
       "witness_coverage": "required",
       "nonvacuous_witness": "IsolationExtremals.Sanity.faber_harris_layerOne_bound_nonvacuous"
     },
     {
       "claim_id": "C3",
       "informal_statement": "Self-contained proof of Faber–Harris (`arXiv:2607.06171v1`, Theorem 1 & §5):\n   for all `N = n + 1`, `D = d + 1`, nonempty `H`, and strictly increasing\n   positive `g`, `|Z(H, D, g)| ≥ N ∑_{j=0}^{D-1} j^(N - 1)`.",
-      "lean_theorem": "IsolationExtremals.faber_harris_total_bound",
-      "lean_statement_sha256": "5c401fef33ed1b523fd46bb778167f831fdd93dbe4409549de84471fa3fcc69f",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
+      "lean_theorem": "IsolationExtremals.faber_harris_total_bound",
+      "lean_statement_sha256": "5c401fef33ed1b523fd46bb778167f831fdd93dbe4409549de84471fa3fcc69f",
       "witness_coverage": "required",
       "nonvacuous_witness": "IsolationExtremals.Sanity.faber_harris_total_bound_nonvacuous"
     },
     {
       "claim_id": "C4",
       "informal_statement": "Every extremal clutter (`S_N`, `\\bar{S}_N`, or `C_4` at `N = 4`, via\n   Nicomachus's identity `4 ∑_{j=0}^d j^3 = (d + 1)^2 d^2`) attains equality\n   `|Z(H, D, g)| = N ∑_{j=0}^{D-1} j^(N - 1)` for all `N, D ≥ 2` and all\n   strictly increasing positive `g`.",
-      "lean_theorem": "IsolationExtremals.extremalClutters_attain_bound",
-      "lean_statement_sha256": "a8bc1f01c2fdaebe4d2de434c72b12ce40ff45ab21a0a4bc3fcce06b076f61a8",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
+      "lean_theorem": "IsolationExtremals.extremalClutters_attain_bound",
+      "lean_statement_sha256": "a8bc1f01c2fdaebe4d2de434c72b12ce40ff45ab21a0a4bc3fcce06b076f61a8",
       "witness_coverage": "required",
       "nonvacuous_witness": "IsolationExtremals.Sanity.extremalClutters_attain_bound_nonvacuous"
     },
     {
       "claim_id": "C5",
       "informal_statement": "For all `N, D ≥ 2`, nonempty `H`, and strictly increasing positive `g`,\n   `|Z(H, D, g)| = N ∑_{j=0}^{D-1} j^(N - 1)` holds if and only if `minEdges H`\n   is `S_N`, `\\bar{S}_N`, or `C_4` (extending Faber–Streib `arXiv:1602.01770v1`\n   from `D = 2` ordinary weights to all `D ≥ 2` and general strictly increasing\n   positive `g`).",
-      "lean_theorem": "IsolationExtremals.isolation_equality_classification",
-      "lean_statement_sha256": "b1ead7f742211c9c3433de8d085f6853dba7b9b74e9db8117c8b5a71176d0142",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
+      "lean_theorem": "IsolationExtremals.isolation_equality_classification",
+      "lean_statement_sha256": "b1ead7f742211c9c3433de8d085f6853dba7b9b74e9db8117c8b5a71176d0142",
       "witness_coverage": "required",
       "nonvacuous_witness": "IsolationExtremals.Sanity.isolation_equality_classification_nonvacuous"
     },
     {
       "claim_id": "C6",
       "informal_statement": "Universal lower bound on `X = W_1 \\ {0^N}`:\n   `|Z(H, D, g) ∩ X| ≥ N (D - 1)^(N - 1)` for all `N, D ≥ 2`, nonempty `H`, and\n   strictly increasing positive `g`.",
-      "lean_theorem": "IsolationExtremals.strictLayerOne_isolation_lower_bound",
-      "lean_statement_sha256": "98ad4bc2ff7233d6cd418e33f561db5a81591a775baea3ebc2f053f2a6c0d5f0",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
+      "lean_theorem": "IsolationExtremals.strictLayerOne_isolation_lower_bound",
+      "lean_statement_sha256": "98ad4bc2ff7233d6cd418e33f561db5a81591a775baea3ebc2f053f2a6c0d5f0",
       "witness_coverage": "required",
       "nonvacuous_witness": "IsolationExtremals.Sanity.strictLayerOne_isolation_lower_bound_nonvacuous"
     },
     {
       "claim_id": "C7",
       "informal_statement": "For all `N, D ≥ 2` and strictly increasing positive `g`, `S_N` attains exact\n   count `N (D - 1)^(N - 1)` on both `W_1` and `X`.",
-      "lean_theorem": "IsolationExtremals.singleton_attains_layerOne_and_strictLayerOne",
-      "lean_statement_sha256": "a2aef6c12ed27193bbb069cc6cd94397dc403616fe9853b67ae66e49bcdbcfac",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": false,
+      "lean_theorem": "IsolationExtremals.singleton_attains_layerOne_and_strictLayerOne",
+      "lean_statement_sha256": "a2aef6c12ed27193bbb069cc6cd94397dc403616fe9853b67ae66e49bcdbcfac",
       "witness_coverage": "required",
       "nonvacuous_witness": "IsolationExtremals.Sanity.singleton_attains_layerOne_and_strictLayerOne_nonvacuous"
     },
     {
       "claim_id": "C8",
       "informal_statement": "Affirmative resolution of the prose conditioning question in Faber–Harris\n   (`arXiv:1604.07035v4`, §7(3)): exact cardinalities `|W_1| = D^N - (D - 1)^N`,\n   `|X| = D^N - (D - 1)^N - 1 > 0`, and strict worst-case probability\n   improvement `|Z_1(S_N)| * |X| < |Z(H) ∩ X| * |W_1|` for all `N, D ≥ 2`,\n   nonempty `H`, and strictly increasing positive `g`.",
-      "lean_theorem": "IsolationExtremals.strictLayerOne_improves_conditioning",
-      "lean_statement_sha256": "cd6b62a95c6625001f50bdbec37f94ace57deed386448c5bf85c9f168588fc64",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
+      "lean_theorem": "IsolationExtremals.strictLayerOne_improves_conditioning",
+      "lean_statement_sha256": "cd6b62a95c6625001f50bdbec37f94ace57deed386448c5bf85c9f168588fc64",
       "witness_coverage": "required",
       "nonvacuous_witness": "IsolationExtremals.Sanity.strictLayerOne_improves_conditioning_nonvacuous"
     }
@@ -110,130 +110,141 @@
   "domain_model_checks": [
     {
       "decl": "IsolationExtremals.edgeWeight",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger C1–C3, lines 10–20",
-      "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "notes": "Each vertex in e contributes g(w(i)) once, even for repeated labels. The empty sum is zero. One common real score and zero edge offsets are the declared model."
+      "discipline": "tcs",
+      "canonical_reference": "Additive Isolation Lemma objective, paper abstract and Faber–Harris, arXiv:2607.06171v1 §5",
+      "restrictions": [
+        "common vertex score",
+        "zero offsets"
+      ],
+      "stated_in": [
+        "abstract",
+        "project.description",
+        "README.md"
+      ],
+      "fidelity": "qualified",
+      "notes": "A sum over vertices counts repeated labels at distinct vertices separately. The empty sum is zero. Positivity and order enter at theorem level. The single g binder is visible there and the sum fixes the offset."
     },
     {
       "decl": "IsolationExtremals.IsMinEdge",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger C1–C3, lines 10–20",
-      "fidelity": "exact",
+      "discipline": "tcs",
+      "canonical_reference": "Minimum edge for the additive objective in Faber–Harris, arXiv:2607.06171v1",
       "restrictions": [],
       "stated_in": [],
-      "notes": "Membership rules out outsiders even for empty H. Weak comparison with every member admits all least-weight ties."
+      "fidelity": "exact",
+      "notes": "Requires the candidate to belong to H and compares it weakly with every edge, including itself. Ties survive. An empty family has no candidate."
     },
     {
       "decl": "IsolationExtremals.IsIsolating",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger C1–C3, lines 10–20",
-      "fidelity": "exact",
+      "discipline": "tcs",
+      "canonical_reference": "Unique minimum in the Isolation Lemma, Mulmuley–Vazirani–Vazirani (1987), as used in C1–C8",
       "restrictions": [],
       "stated_in": [],
-      "notes": "Unique existence ranges over edges meeting that minimum test. Empty families and ties between distinct least edges fail."
-    },
-    {
-      "decl": "IsolationExtremals.isolatingSet",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger C1–C3, lines 10–20",
       "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "notes": "Filtering all functions counts assignments, including choices at unused vertices. No distribution, injectivity or layer condition is implicit."
+      "notes": "Existence and uniqueness range over edges. Two different edges achieving the same least sum fail uniqueness. No extra tie-breaking or injectivity requirement appears."
     },
     {
       "decl": "IsolationExtremals.IsClutter",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger C1, lines 10–12",
-      "fidelity": "exact",
+      "discipline": "tcs",
+      "canonical_reference": "Sperner antichain under inclusion, C1",
       "restrictions": [],
       "stated_in": [],
-      "notes": "Every ordered inclusion of members must be equality. The empty family qualifies. Equal edge sizes are unnecessary."
+      "fidelity": "exact",
+      "notes": "Comparable members must coincide. This accepts an empty family and a sole empty edge. Nonemptiness is handled separately."
     },
     {
       "decl": "IsolationExtremals.minEdges",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger C1 and C5, lines 10–12 and 26–31",
-      "fidelity": "exact",
+      "discipline": "tcs",
+      "canonical_reference": "Inclusion-minimal subfamily in C1 and C5, paper abstract",
       "restrictions": [],
       "stated_in": [],
-      "notes": "The filter retains precisely members with no proper subedge in H. If ∅ belongs, it alone survives. No score enters."
+      "fidelity": "exact",
+      "notes": "Filters members against all contained members. It keeps all inclusion-minimal edges, even of unequal sizes. An empty edge, if present, survives alone."
     },
     {
-      "decl": "IsolationExtremals.singletonHypergraph",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger C4 and C7, lines 21–25 and 36–38",
-      "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "notes": "Taking the image of all vertices gives every singleton once. A proper subfamily does not suffice."
-    },
-    {
-      "decl": "IsolationExtremals.coSingletonHypergraph",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger C4–C5, lines 21–31",
-      "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "notes": "Erasing each possible vertex from the whole universe gives every complement of a singleton. For N=1 it gives {∅}."
-    },
-    {
-      "decl": "IsolationExtremals.IsFourCycle",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger C4–C5, lines 21–31",
-      "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "notes": "An equivalence onto the entire vertex type forces N=4. Exact equality with the four transported pairs allows all relabelings and excludes chords and spare vertices."
-    },
-    {
-      "decl": "IsolationExtremals.IsExtremalClutter",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger C4–C5, lines 21–31",
-      "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "notes": "The inclusive disjunction lists exactly the three shapes and allows overlap at N=2. It contains no assumption about the target count."
+      "decl": "IsolationExtremals.isolatingSet",
+      "discipline": "tcs",
+      "canonical_reference": "Assignment set Z in the abstract and C1–C8",
+      "restrictions": [
+        "restricting uniformly to X"
+      ],
+      "stated_in": [
+        "project.description",
+        "README.md"
+      ],
+      "fidelity": "qualified",
+      "notes": "The full function space is filtered by edge uniqueness. Classical filtering handles real comparison. C8 reads counts as probabilities under uniform sampling on X and on W₁. The count statements need no probability law."
     },
     {
       "decl": "IsolationExtremals.layerOne",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger C2 and C8, lines 13–16 and 39–44",
-      "fidelity": "exact",
+      "discipline": "tcs",
+      "canonical_reference": "Faber–Harris, arXiv:2607.06171v1 Theorem 5 and the abstract definition of W₁",
       "restrictions": [],
       "stated_in": [],
-      "notes": "Hitting the least label 0 at least once gives W₁. Its complement has d choices per vertex. Multiple zeros are permitted."
+      "fidelity": "exact",
+      "notes": "An occurrence of label zero is equivalent to minimum paper level one. Several least coordinates and the constant least vector are allowed. No extra sampling condition is built into membership."
     },
     {
       "decl": "IsolationExtremals.strictLayerOne",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger C6–C8, lines 32–44",
-      "fidelity": "exact",
+      "discipline": "tcs",
+      "canonical_reference": "Proposed X in C6–C8 and the abstract for Faber–Harris, arXiv:1604.07035v4 §7(3), prose question",
       "restrictions": [],
       "stated_in": [],
-      "notes": "A positive label somewhere is equivalent to being nonzero as a function. Together with hitting zero this gives exactly the requested deletion, independently of H and g."
-    },
-    {
-      "decl": "IsolationExtremals.layerOneIsoBound",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger C2 and C6–C7, lines 13–16 and 32–38",
       "fidelity": "exact",
-      "restrictions": [],
-      "stated_in": [],
-      "notes": "The natural product (n+1)d^n gives N(D−1)^(N−1), including the exponent-zero convention."
+      "notes": "Both a zero and a positive label are required. On W₁ the second test deletes exactly the constant least assignment. Multiple zeros remain possible and the choice of X is independent of H and g."
     },
     {
       "decl": "IsolationExtremals.totalIsoBound",
-      "discipline": "pure-math",
-      "canonical_reference": "The informal claim ledger C3–C5, lines 17–31",
-      "fidelity": "exact",
+      "discipline": "tcs",
+      "canonical_reference": "Faber–Harris, arXiv:2607.06171v1 Theorem 1, C3–C5",
       "restrictions": [],
       "stated_in": [],
-      "notes": "Finset.range (d+1) runs from 0 through d. Multiplying the sum of nth powers by n+1 gives the required total, including the zero term."
+      "fidelity": "exact",
+      "notes": "The range ends at d inclusive and n is the exponent. Substitution gives N times the sum through D−1 of j^(N−1), including the zero term even at N=1."
+    },
+    {
+      "decl": "IsolationExtremals.layerOneIsoBound",
+      "discipline": "tcs",
+      "canonical_reference": "Faber–Harris, arXiv:2607.06171v1 Theorem 5, C2 and C6–C7",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The integer (n+1)d^n equals N(D−1)^(N−1), including 0^0=1 for the one-vertex one-level case."
+    },
+    {
+      "decl": "IsolationExtremals.singletonHypergraph",
+      "discipline": "tcs",
+      "canonical_reference": "S_N in C4, C5, C7 and C8, cf. Faber–Streib, arXiv:1602.01770v1",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Image of every vertex under singleton formation gives the whole family. All relabelings preserve it."
+    },
+    {
+      "decl": "IsolationExtremals.coSingletonHypergraph",
+      "discipline": "tcs",
+      "canonical_reference": "Complement family in C4 and C5, cf. Faber–Streib, arXiv:1602.01770v1",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Erasing each possible vertex from the full universe gives every co-singleton. At N=2 this agrees with the singleton family."
+    },
+    {
+      "decl": "IsolationExtremals.IsFourCycle",
+      "discipline": "tcs",
+      "canonical_reference": "C₄ = K₂,₂ in the abstract and C4–C5, cf. Faber–Streib, arXiv:1602.01770v1",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "A bijection onto the whole vertex set forces N=4. Exact equality to the four cyclic pairs allows any relabeling and excludes diagonals and spare vertices."
+    },
+    {
+      "decl": "IsolationExtremals.IsExtremalClutter",
+      "discipline": "tcs",
+      "canonical_reference": "Three structural alternatives in C4–C5, extending Faber–Streib, arXiv:1602.01770v1",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Inclusive disjunction covers the overlap at N=2. It never invokes the desired count. C4 tests H itself and C5 tests only its minimal family."
     }
-  ],
-  "shipped_source_files": 7
+  ]
 }
