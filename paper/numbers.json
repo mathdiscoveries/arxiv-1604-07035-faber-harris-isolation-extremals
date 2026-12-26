@@ -1,0 +1,754 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "exhaustive_clutter_rigidity_and_conditioning",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "nicomachus_identity_d2_to_20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "private_subset_inequality_k2_to_12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "strict_conditioning_improvement_grid",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "printed_denom_typo_witness_n2_d3",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "c4_iso_d2": {
+      "auxiliary": false,
+      "key": "c4_iso_d2",
+      "note": "Exact isolating count d^2(d-1)^2 = 4 sum j^3 for C_4 at d=2",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "c4_iso_d3": {
+      "auxiliary": false,
+      "key": "c4_iso_d3",
+      "note": "Exact isolating count d^2(d-1)^2 = 4 sum j^3 for C_4 at d=3",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "c4_iso_d4": {
+      "auxiliary": false,
+      "key": "c4_iso_d4",
+      "note": "Exact isolating count d^2(d-1)^2 = 4 sum j^3 for C_4 at d=4",
+      "ratio": null,
+      "raw": "144",
+      "tex": "144",
+      "word": "one hundred forty-four"
+    },
+    "c4_iso_d5": {
+      "auxiliary": false,
+      "key": "c4_iso_d5",
+      "note": "Exact isolating count d^2(d-1)^2 = 4 sum j^3 for C_4 at d=5",
+      "ratio": null,
+      "raw": "400",
+      "tex": "400",
+      "word": "four hundred"
+    },
+    "dedekind_nonempty_n2": {
+      "auxiliary": false,
+      "key": "dedekind_nonempty_n2",
+      "note": "Number of nonempty clutters on [2] (D(2) - 1)",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "dedekind_nonempty_n3": {
+      "auxiliary": false,
+      "key": "dedekind_nonempty_n3",
+      "note": "Number of nonempty clutters on [3] (D(3) - 1)",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "dedekind_nonempty_n4": {
+      "auxiliary": false,
+      "key": "dedekind_nonempty_n4",
+      "note": "Number of nonempty clutters on [4] (D(4) - 1)",
+      "ratio": null,
+      "raw": "167",
+      "tex": "167",
+      "word": "one hundred sixty-seven"
+    },
+    "dedekind_nonempty_n5": {
+      "auxiliary": false,
+      "key": "dedekind_nonempty_n5",
+      "note": "Number of nonempty clutters on [5] (D(5) - 1)",
+      "ratio": null,
+      "raw": "7580",
+      "tex": "7580",
+      "word": "seven thousand five hundred eighty"
+    },
+    "extremal_labeled_n2": {
+      "auxiliary": false,
+      "key": "extremal_labeled_n2",
+      "note": "Number of labeled extremal clutters on [2]",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "extremal_labeled_n3": {
+      "auxiliary": false,
+      "key": "extremal_labeled_n3",
+      "note": "Number of labeled extremal clutters on [3]",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "extremal_labeled_n4": {
+      "auxiliary": false,
+      "key": "extremal_labeled_n4",
+      "note": "Number of labeled extremal clutters on [4]",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "extremal_labeled_n5": {
+      "auxiliary": false,
+      "key": "extremal_labeled_n5",
+      "note": "Number of labeled extremal clutters on [5]",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "iso_floor_n2_d2": {
+      "auxiliary": false,
+      "key": "iso_floor_n2_d2",
+      "note": "Faber-Harris extremal floor for n2_d2",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "iso_floor_n3_d2": {
+      "auxiliary": false,
+      "key": "iso_floor_n3_d2",
+      "note": "Faber-Harris extremal floor for n3_d2",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "iso_floor_n4_d2": {
+      "auxiliary": false,
+      "key": "iso_floor_n4_d2",
+      "note": "Faber-Harris extremal floor for n4_d2",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "iso_floor_n4_d3": {
+      "auxiliary": false,
+      "key": "iso_floor_n4_d3",
+      "note": "Faber-Harris extremal floor for n4_d3",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "iso_floor_n4_d4": {
+      "auxiliary": false,
+      "key": "iso_floor_n4_d4",
+      "note": "Faber-Harris extremal floor for n4_d4",
+      "ratio": null,
+      "raw": "144",
+      "tex": "144",
+      "word": "one hundred forty-four"
+    },
+    "iso_floor_n5_d2": {
+      "auxiliary": false,
+      "key": "iso_floor_n5_d2",
+      "note": "Faber-Harris extremal floor for n5_d2",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "nonext_gap_n2_d2": {
+      "auxiliary": false,
+      "key": "nonext_gap_n2_d2",
+      "note": "Spectral gap above extremal floor (n2_d2)",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "nonext_gap_n3_d2": {
+      "auxiliary": false,
+      "key": "nonext_gap_n3_d2",
+      "note": "Spectral gap above extremal floor (n3_d2)",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "nonext_gap_n4_d2": {
+      "auxiliary": false,
+      "key": "nonext_gap_n4_d2",
+      "note": "Spectral gap above extremal floor (n4_d2)",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "nonext_gap_n4_d3": {
+      "auxiliary": false,
+      "key": "nonext_gap_n4_d3",
+      "note": "Spectral gap above extremal floor (n4_d3)",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "nonext_gap_n4_d4": {
+      "auxiliary": false,
+      "key": "nonext_gap_n4_d4",
+      "note": "Spectral gap above extremal floor (n4_d4)",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "nonext_gap_n5_d2": {
+      "auxiliary": false,
+      "key": "nonext_gap_n5_d2",
+      "note": "Spectral gap above extremal floor (n5_d2)",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "nonext_min_n2_d2": {
+      "auxiliary": false,
+      "key": "nonext_min_n2_d2",
+      "note": "Smallest isolating count among non-extremal clutters (n2_d2)",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "nonext_min_n3_d2": {
+      "auxiliary": false,
+      "key": "nonext_min_n3_d2",
+      "note": "Smallest isolating count among non-extremal clutters (n3_d2)",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "nonext_min_n4_d2": {
+      "auxiliary": false,
+      "key": "nonext_min_n4_d2",
+      "note": "Smallest isolating count among non-extremal clutters (n4_d2)",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "nonext_min_n4_d3": {
+      "auxiliary": false,
+      "key": "nonext_min_n4_d3",
+      "note": "Smallest isolating count among non-extremal clutters (n4_d3)",
+      "ratio": null,
+      "raw": "39",
+      "tex": "39",
+      "word": "thirty-nine"
+    },
+    "nonext_min_n4_d4": {
+      "auxiliary": false,
+      "key": "nonext_min_n4_d4",
+      "note": "Smallest isolating count among non-extremal clutters (n4_d4)",
+      "ratio": null,
+      "raw": "150",
+      "tex": "150",
+      "word": "one hundred fifty"
+    },
+    "nonext_min_n5_d2": {
+      "auxiliary": false,
+      "key": "nonext_min_n5_d2",
+      "note": "Smallest isolating count among non-extremal clutters (n5_d2)",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "num_n2_d2": {
+      "auxiliary": false,
+      "key": "num_n2_d2",
+      "note": "n(d-1)^(n-1) for n=2, d=2",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "num_n2_d3": {
+      "auxiliary": false,
+      "key": "num_n2_d3",
+      "note": "n(d-1)^(n-1) for n=2, d=3",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "num_n3_d2": {
+      "auxiliary": false,
+      "key": "num_n3_d2",
+      "note": "n(d-1)^(n-1) for n=3, d=2",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "num_n3_d3": {
+      "auxiliary": false,
+      "key": "num_n3_d3",
+      "note": "n(d-1)^(n-1) for n=3, d=3",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "num_n4_d2": {
+      "auxiliary": false,
+      "key": "num_n4_d2",
+      "note": "n(d-1)^(n-1) for n=4, d=2",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "num_n4_d3": {
+      "auxiliary": false,
+      "key": "num_n4_d3",
+      "note": "n(d-1)^(n-1) for n=4, d=3",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "num_n4_d4": {
+      "auxiliary": false,
+      "key": "num_n4_d4",
+      "note": "n(d-1)^(n-1) for n=4, d=4",
+      "ratio": null,
+      "raw": "108",
+      "tex": "108",
+      "word": "one hundred eight"
+    },
+    "num_n5_d2": {
+      "auxiliary": false,
+      "key": "num_n5_d2",
+      "note": "n(d-1)^(n-1) for n=5, d=2",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "printed_denom_n2_d3": {
+      "auxiliary": false,
+      "key": "printed_denom_n2_d3",
+      "note": "Printed denominator 3^2 - 2^1 in arXiv:1604.07035v4 \u00a77(3)",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "pw1_pct_n2_d2": {
+      "auxiliary": false,
+      "key": "pw1_pct_n2_d2",
+      "note": "Exact downward-floored 2-dp worst-case W_1 probability (%) for n=2, d=2",
+      "ratio": null,
+      "raw": "66.66",
+      "tex": "66.66",
+      "word": null
+    },
+    "pw1_pct_n2_d3": {
+      "auxiliary": false,
+      "key": "pw1_pct_n2_d3",
+      "note": "Exact downward-floored 2-dp worst-case W_1 probability (%) for n=2, d=3",
+      "ratio": null,
+      "raw": "80.00",
+      "tex": "80.00",
+      "word": null
+    },
+    "pw1_pct_n3_d2": {
+      "auxiliary": false,
+      "key": "pw1_pct_n3_d2",
+      "note": "Exact downward-floored 2-dp worst-case W_1 probability (%) for n=3, d=2",
+      "ratio": null,
+      "raw": "42.85",
+      "tex": "42.85",
+      "word": null
+    },
+    "pw1_pct_n3_d3": {
+      "auxiliary": false,
+      "key": "pw1_pct_n3_d3",
+      "note": "Exact downward-floored 2-dp worst-case W_1 probability (%) for n=3, d=3",
+      "ratio": null,
+      "raw": "63.15",
+      "tex": "63.15",
+      "word": null
+    },
+    "pw1_pct_n4_d2": {
+      "auxiliary": false,
+      "key": "pw1_pct_n4_d2",
+      "note": "Exact downward-floored 2-dp worst-case W_1 probability (%) for n=4, d=2",
+      "ratio": null,
+      "raw": "26.66",
+      "tex": "26.66",
+      "word": null
+    },
+    "pw1_pct_n4_d3": {
+      "auxiliary": false,
+      "key": "pw1_pct_n4_d3",
+      "note": "Exact downward-floored 2-dp worst-case W_1 probability (%) for n=4, d=3",
+      "ratio": null,
+      "raw": "49.23",
+      "tex": "49.23",
+      "word": null
+    },
+    "pw1_pct_n4_d4": {
+      "auxiliary": false,
+      "key": "pw1_pct_n4_d4",
+      "note": "Exact downward-floored 2-dp worst-case W_1 probability (%) for n=4, d=4",
+      "ratio": null,
+      "raw": "61.71",
+      "tex": "61.71",
+      "word": null
+    },
+    "pw1_pct_n5_d2": {
+      "auxiliary": false,
+      "key": "pw1_pct_n5_d2",
+      "note": "Exact downward-floored 2-dp worst-case W_1 probability (%) for n=5, d=2",
+      "ratio": null,
+      "raw": "16.12",
+      "tex": "16.12",
+      "word": null
+    },
+    "px_pct_n2_d2": {
+      "auxiliary": false,
+      "key": "px_pct_n2_d2",
+      "note": "Exact downward-floored 2-dp worst-case X probability (%) for n=2, d=2",
+      "ratio": null,
+      "raw": "100.00",
+      "tex": "100.00",
+      "word": null
+    },
+    "px_pct_n2_d3": {
+      "auxiliary": false,
+      "key": "px_pct_n2_d3",
+      "note": "Exact downward-floored 2-dp worst-case X probability (%) for n=2, d=3",
+      "ratio": null,
+      "raw": "100.00",
+      "tex": "100.00",
+      "word": null
+    },
+    "px_pct_n3_d2": {
+      "auxiliary": false,
+      "key": "px_pct_n3_d2",
+      "note": "Exact downward-floored 2-dp worst-case X probability (%) for n=3, d=2",
+      "ratio": null,
+      "raw": "50.00",
+      "tex": "50.00",
+      "word": null
+    },
+    "px_pct_n3_d3": {
+      "auxiliary": false,
+      "key": "px_pct_n3_d3",
+      "note": "Exact downward-floored 2-dp worst-case X probability (%) for n=3, d=3",
+      "ratio": null,
+      "raw": "66.66",
+      "tex": "66.66",
+      "word": null
+    },
+    "px_pct_n4_d2": {
+      "auxiliary": false,
+      "key": "px_pct_n4_d2",
+      "note": "Exact downward-floored 2-dp worst-case X probability (%) for n=4, d=2",
+      "ratio": null,
+      "raw": "28.57",
+      "tex": "28.57",
+      "word": null
+    },
+    "px_pct_n4_d3": {
+      "auxiliary": false,
+      "key": "px_pct_n4_d3",
+      "note": "Exact downward-floored 2-dp worst-case X probability (%) for n=4, d=3",
+      "ratio": null,
+      "raw": "50.00",
+      "tex": "50.00",
+      "word": null
+    },
+    "px_pct_n4_d4": {
+      "auxiliary": false,
+      "key": "px_pct_n4_d4",
+      "note": "Exact downward-floored 2-dp worst-case X probability (%) for n=4, d=4",
+      "ratio": null,
+      "raw": "62.06",
+      "tex": "62.06",
+      "word": null
+    },
+    "px_pct_n5_d2": {
+      "auxiliary": false,
+      "key": "px_pct_n5_d2",
+      "note": "Exact downward-floored 2-dp worst-case X probability (%) for n=5, d=2",
+      "ratio": null,
+      "raw": "16.66",
+      "tex": "16.66",
+      "word": null
+    },
+    "rel_gain_pct_n2_d2": {
+      "auxiliary": false,
+      "key": "rel_gain_pct_n2_d2",
+      "note": "Exact downward-floored 2-dp relative gain 1/|X| (%) for n=2, d=2",
+      "ratio": null,
+      "raw": "50.00",
+      "tex": "50.00",
+      "word": null
+    },
+    "rel_gain_pct_n2_d3": {
+      "auxiliary": false,
+      "key": "rel_gain_pct_n2_d3",
+      "note": "Exact downward-floored 2-dp relative gain 1/|X| (%) for n=2, d=3",
+      "ratio": null,
+      "raw": "25.00",
+      "tex": "25.00",
+      "word": null
+    },
+    "rel_gain_pct_n3_d2": {
+      "auxiliary": false,
+      "key": "rel_gain_pct_n3_d2",
+      "note": "Exact downward-floored 2-dp relative gain 1/|X| (%) for n=3, d=2",
+      "ratio": null,
+      "raw": "16.66",
+      "tex": "16.66",
+      "word": null
+    },
+    "rel_gain_pct_n3_d3": {
+      "auxiliary": false,
+      "key": "rel_gain_pct_n3_d3",
+      "note": "Exact downward-floored 2-dp relative gain 1/|X| (%) for n=3, d=3",
+      "ratio": null,
+      "raw": "5.55",
+      "tex": "5.55",
+      "word": null
+    },
+    "rel_gain_pct_n4_d2": {
+      "auxiliary": false,
+      "key": "rel_gain_pct_n4_d2",
+      "note": "Exact downward-floored 2-dp relative gain 1/|X| (%) for n=4, d=2",
+      "ratio": null,
+      "raw": "7.14",
+      "tex": "7.14",
+      "word": null
+    },
+    "rel_gain_pct_n4_d3": {
+      "auxiliary": false,
+      "key": "rel_gain_pct_n4_d3",
+      "note": "Exact downward-floored 2-dp relative gain 1/|X| (%) for n=4, d=3",
+      "ratio": null,
+      "raw": "1.56",
+      "tex": "1.56",
+      "word": null
+    },
+    "rel_gain_pct_n4_d4": {
+      "auxiliary": false,
+      "key": "rel_gain_pct_n4_d4",
+      "note": "Exact downward-floored 2-dp relative gain 1/|X| (%) for n=4, d=4",
+      "ratio": null,
+      "raw": "0.57",
+      "tex": "0.57",
+      "word": null
+    },
+    "rel_gain_pct_n5_d2": {
+      "auxiliary": false,
+      "key": "rel_gain_pct_n5_d2",
+      "note": "Exact downward-floored 2-dp relative gain 1/|X| (%) for n=5, d=2",
+      "ratio": null,
+      "raw": "3.33",
+      "tex": "3.33",
+      "word": null
+    },
+    "total_sweep_profiles": {
+      "auxiliary": false,
+      "key": "total_sweep_profiles",
+      "note": "Total (n, g) exhaustive clutter sweeps verified",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "w1_n2_d2": {
+      "auxiliary": false,
+      "key": "w1_n2_d2",
+      "note": "|W_1| for n=2, d=2",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "w1_n2_d3": {
+      "auxiliary": false,
+      "key": "w1_n2_d3",
+      "note": "|W_1| for n=2, d=3",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "w1_n3_d2": {
+      "auxiliary": false,
+      "key": "w1_n3_d2",
+      "note": "|W_1| for n=3, d=2",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "w1_n3_d3": {
+      "auxiliary": false,
+      "key": "w1_n3_d3",
+      "note": "|W_1| for n=3, d=3",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "w1_n4_d2": {
+      "auxiliary": false,
+      "key": "w1_n4_d2",
+      "note": "|W_1| for n=4, d=2",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "w1_n4_d3": {
+      "auxiliary": false,
+      "key": "w1_n4_d3",
+      "note": "|W_1| for n=4, d=3",
+      "ratio": null,
+      "raw": "65",
+      "tex": "65",
+      "word": "sixty-five"
+    },
+    "w1_n4_d4": {
+      "auxiliary": false,
+      "key": "w1_n4_d4",
+      "note": "|W_1| for n=4, d=4",
+      "ratio": null,
+      "raw": "175",
+      "tex": "175",
+      "word": "one hundred seventy-five"
+    },
+    "w1_n5_d2": {
+      "auxiliary": false,
+      "key": "w1_n5_d2",
+      "note": "|W_1| for n=5, d=2",
+      "ratio": null,
+      "raw": "31",
+      "tex": "31",
+      "word": "thirty-one"
+    },
+    "x_n2_d2": {
+      "auxiliary": false,
+      "key": "x_n2_d2",
+      "note": "|X| for n=2, d=2",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "x_n2_d3": {
+      "auxiliary": false,
+      "key": "x_n2_d3",
+      "note": "|X| for n=2, d=3",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "x_n3_d2": {
+      "auxiliary": false,
+      "key": "x_n3_d2",
+      "note": "|X| for n=3, d=2",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "x_n3_d3": {
+      "auxiliary": false,
+      "key": "x_n3_d3",
+      "note": "|X| for n=3, d=3",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "x_n4_d2": {
+      "auxiliary": false,
+      "key": "x_n4_d2",
+      "note": "|X| for n=4, d=2",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "x_n4_d3": {
+      "auxiliary": false,
+      "key": "x_n4_d3",
+      "note": "|X| for n=4, d=3",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    },
+    "x_n4_d4": {
+      "auxiliary": false,
+      "key": "x_n4_d4",
+      "note": "|X| for n=4, d=4",
+      "ratio": null,
+      "raw": "174",
+      "tex": "174",
+      "word": "one hundred seventy-four"
+    },
+    "x_n5_d2": {
+      "auxiliary": false,
+      "key": "x_n5_d2",
+      "note": "|X| for n=5, d=2",
+      "ratio": null,
+      "raw": "30",
+      "tex": "30",
+      "word": "thirty"
+    }
+  }
+}
