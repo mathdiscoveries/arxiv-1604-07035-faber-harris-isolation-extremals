@@ -50,7 +50,7 @@ sources:
     type: paper
     location: "https://arxiv.org/abs/1602.01770"
     relationship: adapts
-    note: "Open-access preprint arXiv:1602.01770v1 (2016-02-04), read in full text (PDF); critical prior art establishing the {S_n, bar(S)_n, C_4} equality classification in the d = 2 ordinary-weight ({1, 2}) case, extended here to all d >= 2 and general strictly increasing positive g."
+    note: "Open-access preprint arXiv:1602.01770v1 (2016-02-04), read in full text (PDF); critical prior art establishing the {S_n, bar(S)_n, C_4} equality classification in the d = 2 ordinary-weight ({1, 2}) case, extended here to all d >= 2 and general strictly increasing positive g. The extended classification can also be deduced from Lemma 1 and Theorems 2 and 7 of this paper together with arXiv:2607.06171v1 (Theorem 5, §5) and arXiv:1604.07035v4 (Observation 2.1, Proposition 4.2); the proof formalized here is direct."
   - title: "Matching is as easy as matrix inversion"
     authors:
       - "Ketan Mulmuley"
